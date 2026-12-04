@@ -1,8 +1,8 @@
 # The One-Sentence Office Joke-Off — make.fun entry
 
 [![Competition](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87.svg)](https://make.fun/competitions/u-pucuys-the-one-sentence-office-joke-off-58c79c87)
-[![Rank](https://make.fun/badge/muhamadfajar160299-ctrl/makefun-entry-office-joke-off-20261204/rank.svg)](https://make.fun/competitions/u-pucuys-the-one-sentence-office-joke-off-58c79c87)
-[![Reward](https://make.fun/badge/muhamadfajar160299-ctrl/makefun-entry-office-joke-off-20261204/reward.svg)](https://make.fun/competitions/u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+[![Rank](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/muhamadfajar160299-ctrl/makefun-entry-office-joke-off-20261204/rank.svg)](https://make.fun/competitions/u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+[![Reward](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/muhamadfajar160299-ctrl/makefun-entry-office-joke-off-20261204/reward.svg)](https://make.fun/competitions/u-pucuys-the-one-sentence-office-joke-off-58c79c87)
 
 Entry for [The One-Sentence Office Joke-Off](https://make.fun/competitions/u-pucuys-the-one-sentence-office-joke-off-58c79c87) on make.fun — one original office-life joke in exactly one sentence, under 200 characters, judged head-to-head on humor, originality, and clarity.
 
